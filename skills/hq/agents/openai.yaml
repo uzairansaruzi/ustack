@@ -1,0 +1,6 @@
+interface:
+  display_name: "HQ"
+  short_description: "Low-noise front-desk thread paired with an Opus orchestrator"
+  default_prompt: "Use $hq to start a front-desk session with an Opus orchestrator."
+policy:
+  allow_implicit_invocation: false
